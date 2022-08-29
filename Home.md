@@ -1,0 +1,23 @@
+### A Haskell Microservice
+https://jxxcarlson.medium.com/a-haskell-microservice-19c6bf314303
+
+### Building a small microservice in Haskell
+https://www.wjwh.eu/posts/2019-11-01-haskell-shorturls.html
+
+### Tagless final — from a different perspective
+https://blog.craftlab.hu/tagless-final-from-a-different-perspective-72321a29bbe3
+
+### A Prelude of Purity: Scaling Back ZIO
+https://medium.com/scalac/a-prelude-of-purity-scaling-back-zio-ef26af4bcbb
+
+### From idea to product with ZLayer
+https://scala.monster/welcome-zio/
+
+### ZIO Prelude - ZIO World 2021 (slide)
+https://www.slideshare.net/jv2301/zio-prelude-zio-world-2021
+
+### Veronika Romashkina: Lift Unliftable (and unlift liftable) @Zurihac21 (YouTube)
+https://www.youtube.com/watch?v=wJsXjsCvSPg
+
+### Functional World #2 ▶️ Exploring ZIO Prelude The game-changer for type classes in Scala
+https://www.youtube.com/watch?v=OzoMofqsPg8&t=814s
