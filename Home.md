@@ -21,3 +21,6 @@ https://www.youtube.com/watch?v=wJsXjsCvSPg
 
 ### Functional World #2 ▶️ Exploring ZIO Prelude The game-changer for type classes in Scala
 https://www.youtube.com/watch?v=OzoMofqsPg8&t=814s
+
+### Guest lecture: Concurrency in Haskell
+https://www.youtube.com/watch?v=nrTge_JCib0
