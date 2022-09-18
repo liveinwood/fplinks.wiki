@@ -30,3 +30,6 @@ https://www.reddit.com/r/haskell/comments/xg80z9/hello_world_haskell/
 
 ### Understanding Space Leaks From StateT
 https://free.cofree.io/2021/12/13/space-leak/
+
+### Free Monad vs Tagless Final
+https://medium.com/@agaro1121/free-monad-vs-tagless-final-623f92313eac
