@@ -27,3 +27,6 @@ https://www.youtube.com/watch?v=nrTge_JCib0
 
 ### Effectful の話
 https://www.reddit.com/r/haskell/comments/xg80z9/hello_world_haskell/
+
+### Understanding Space Leaks From StateT
+https://free.cofree.io/2021/12/13/space-leak/
