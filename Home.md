@@ -24,3 +24,6 @@ https://www.youtube.com/watch?v=OzoMofqsPg8&t=814s
 
 ### Guest lecture: Concurrency in Haskell
 https://www.youtube.com/watch?v=nrTge_JCib0
+
+### Effectful の話
+https://www.reddit.com/r/haskell/comments/xg80z9/hello_world_haskell/
