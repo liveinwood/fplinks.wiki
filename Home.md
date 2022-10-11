@@ -36,3 +36,12 @@ https://medium.com/@agaro1121/free-monad-vs-tagless-final-623f92313eac
 
 ### Final Tagless vs Free Monad
 https://docs.google.com/presentation/d/1VhS8ySgk2w5RoN_l_Ar_axcE4Dzf97zLw1uuzUJQbCo/edit#slide=id.g575348a5eb_0_0
+
+### Haskell Knowledge Map
+https://kowainik.github.io/images/Haskell_Knowledge_Map.png
+
+### Learn Haskell by building a blog generator
+https://lhbg-book.link/
+
+### Haskell Study Plan
+https://github.com/soupi/haskell-study-plan
