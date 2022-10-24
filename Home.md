@@ -45,3 +45,6 @@ https://lhbg-book.link/
 
 ### Haskell Study Plan
 https://github.com/soupi/haskell-study-plan
+
+### PureScript: Jordan's Reference
+https://jordanmartinez.github.io/purescript-jordans-reference-site/Preface.html
