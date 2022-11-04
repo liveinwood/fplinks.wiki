@@ -48,3 +48,6 @@ https://github.com/soupi/haskell-study-plan
 
 ### PureScript: Jordan's Reference
 https://jordanmartinez.github.io/purescript-jordans-reference-site/Preface.html
+
+### "Making Impossible States Impossible" by Richard Feldman
+https://www.youtube.com/watch?v=IcgmSRJHu_8&t=308s
