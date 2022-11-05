@@ -51,3 +51,6 @@ https://jordanmartinez.github.io/purescript-jordans-reference-site/Preface.html
 
 ### "Making Impossible States Impossible" by Richard Feldman
 https://www.youtube.com/watch?v=IcgmSRJHu_8&t=308s
+
+### Beginner-friendly intro to Free Monads
+https://docs.google.com/presentation/d/16RkU8jC0u2jKtCFChGIQ1TCgKDOcEoU7_sCO61V4YfA/edit#slide=id.g35f391192_00
