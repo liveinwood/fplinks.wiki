@@ -57,3 +57,6 @@ https://docs.google.com/presentation/d/16RkU8jC0u2jKtCFChGIQ1TCgKDOcEoU7_sCO61V4
 
 ### Getting started with Haskell projects using Scotty
 https://www.stackbuilders.com/blog/getting-started-with-haskell-projects-using-scotty/
+
+### Data Modeling Resources in Elm
+https://thoughtbot.com/blog/data-modeling-resources-in-elm
