@@ -77,4 +77,7 @@ https://softwaremill.com/the-future-of-effects-in-scala/
 #### Error Tracking Is Commercially Worthless (reddit)
 https://www.reddit.com/r/scala/comments/szmg95/error_tracking_is_commercially_worthless/
 
+### Error handling for Cats Effect IO (reddit)
+https://www.reddit.com/r/scala/comments/yz9off/error_handling_for_cats_effect_io/
+
 
