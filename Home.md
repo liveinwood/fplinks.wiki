@@ -60,3 +60,21 @@ https://www.stackbuilders.com/blog/getting-started-with-haskell-projects-using-s
 
 ### Data Modeling Resources in Elm
 https://thoughtbot.com/blog/data-modeling-resources-in-elm
+
+### effect tracking
+#### Effect Tracking Is Commercially Worthless
+https://degoes.net/articles/no-effect-tracking
+
+#### Tracking Side Effects in Scala
+https://alexn.org/blog/2022/05/23/tracking-effects-in-scala/
+
+#### Tracking Side Effects in Scala (reddit)
+https://www.reddit.com/r/scala/comments/uw8lix/tracking_side_effects_in_scala/
+
+#### The future of effects in Scala?
+https://softwaremill.com/the-future-of-effects-in-scala/
+
+#### Error Tracking Is Commercially Worthless (reddit)
+https://www.reddit.com/r/scala/comments/szmg95/error_tracking_is_commercially_worthless/
+
+
