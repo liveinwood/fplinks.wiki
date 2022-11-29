@@ -80,4 +80,9 @@ https://www.reddit.com/r/scala/comments/szmg95/error_tracking_is_commercially_wo
 ### Error handling for Cats Effect IO (reddit)
 https://www.reddit.com/r/scala/comments/yz9off/error_handling_for_cats_effect_io/
 
+### No error channels in Haskell effects - does that cause a lot of boilerplate/defensive coding? (reddit)
+https://www.reddit.com/r/haskell/comments/wxjx6f/no_error_channels_in_haskell_effects_does_that/
+
+### THE THREE KINDS OF HASKELL EXCEPTIONS AND HOW TO USE THEM
+https://www.tweag.io/blog/2020-04-16-exceptions-in-haskell/
 
