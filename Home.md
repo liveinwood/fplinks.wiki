@@ -86,3 +86,6 @@ https://www.reddit.com/r/haskell/comments/wxjx6f/no_error_channels_in_haskell_ef
 ### THE THREE KINDS OF HASKELL EXCEPTIONS AND HOW TO USE THEM
 https://www.tweag.io/blog/2020-04-16-exceptions-in-haskell/
 
+### Building real-world Haskell applications using Tagless-Final and ReaderT
+https://fpunfold.com/2023/01/30/final-tagless-readert.html
+
