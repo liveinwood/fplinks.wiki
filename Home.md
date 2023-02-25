@@ -89,3 +89,6 @@ https://www.tweag.io/blog/2020-04-16-exceptions-in-haskell/
 ### Building real-world Haskell applications using Tagless-Final and ReaderT
 https://fpunfold.com/2023/01/30/final-tagless-readert.html
 
+### A Few Things You Always Wanted to Know About Tagless-Final
+https://www.youtube.com/watch?v=gPHo6moN9Uk
+
