@@ -92,3 +92,5 @@ https://fpunfold.com/2023/01/30/final-tagless-readert.html
 ### A Few Things You Always Wanted to Know About Tagless-Final
 https://www.youtube.com/watch?v=gPHo6moN9Uk
 
+### Why are FP devs obsessed with Referential Transparency?
+https://dev.to/zelenya/why-are-fp-devs-obsessed-with-referential-transparency-50cb
