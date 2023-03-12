@@ -95,3 +95,13 @@ https://www.youtube.com/watch?v=gPHo6moN9Uk
 ### Why are FP devs obsessed with Referential Transparency?
 https://dev.to/zelenya/why-are-fp-devs-obsessed-with-referential-transparency-50cb
 
+## effect zoo
+### Effect Zoo for Scala 3
+https://github.com/marcinzh/effect-zoo
+### Effect Zoo: Subjective and Objective Analysis of Haskell Effect Frameworks
+https://github.com/ocharles/effect-zoo
+### The effect semantics zoo
+https://github.com/lexi-lambda/eff/blob/master/notes/semantics-zoo.md
+### [effects-landscape](https://github.com/JeanHuguesdeRaigniac/effects-landscape)
+/
+[effects-landscape](https://github.com/JeanHuguesdeRaigniac/effects-landscape)
