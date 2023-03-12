@@ -95,5 +95,3 @@ https://www.youtube.com/watch?v=gPHo6moN9Uk
 ### Why are FP devs obsessed with Referential Transparency?
 https://dev.to/zelenya/why-are-fp-devs-obsessed-with-referential-transparency-50cb
 
-### Haskell Study Plan
-https://github.com/soupi/haskell-study-plan
