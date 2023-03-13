@@ -105,3 +105,7 @@ https://github.com/lexi-lambda/eff/blob/master/notes/semantics-zoo.md
 ### [effects-landscape](https://github.com/JeanHuguesdeRaigniac/effects-landscape)
 /
 [effects-landscape](https://github.com/JeanHuguesdeRaigniac/effects-landscape)
+
+
+## What is ZIO error channel and how to get a feeling about what to put in it?
+https://stackoverflow.com/questions/63712633/what-is-zio-error-channel-and-how-to-get-a-feeling-about-what-to-put-in-it
