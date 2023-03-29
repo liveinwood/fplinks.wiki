@@ -111,3 +111,8 @@ https://github.com/lexi-lambda/eff/blob/master/notes/semantics-zoo.md
 
 ## What is ZIO error channel and how to get a feeling about what to put in it?
 https://stackoverflow.com/questions/63712633/what-is-zio-error-channel-and-how-to-get-a-feeling-about-what-to-put-in-it
+
+
+## Cats Effect introduction for total newbies
+https://www.reddit.com/r/scala/comments/125gt8c/cats_effect_introduction_for_total_newbies/
+https://yadukrishnan.live/series/cats-effect
