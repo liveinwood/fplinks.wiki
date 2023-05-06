@@ -108,6 +108,8 @@ https://github.com/lexi-lambda/eff/blob/master/notes/semantics-zoo.md
 /
 [effects-landscape](https://github.com/JeanHuguesdeRaigniac/effects-landscape)
 
+## The "Services" design pattern
+https://brandonchinn178.github.io/posts/2023/05/03/services-design-pattern
 
 ## What is ZIO error channel and how to get a feeling about what to put in it?
 https://stackoverflow.com/questions/63712633/what-is-zio-error-channel-and-how-to-get-a-feeling-about-what-to-put-in-it
