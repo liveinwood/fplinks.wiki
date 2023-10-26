@@ -16,6 +16,8 @@ https://scala.monster/welcome-zio/
 ### ZIO Prelude - ZIO World 2021 (slide)
 https://www.slideshare.net/jv2301/zio-prelude-zio-world-2021
 
+### foldl foldr の話
+https://github.com/hasura/graphql-engine/pull/2933#discussion_r328821960
 ### Veronika Romashkina: Lift Unliftable (and unlift liftable) @Zurihac21 (YouTube)
 https://www.youtube.com/watch?v=wJsXjsCvSPg
 
