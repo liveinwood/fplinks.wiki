@@ -124,3 +124,12 @@ https://yadukrishnan.live/series/cats-effect
 
 
 https://github.com/haskell-beginners-2022/course-plan
+
+## Haskell Design Patterns: The Handle Pattern
+https://jaspervdj.be/posts/2018-03-08-handle-pattern.html
+
+## The Service Pattern
+https://www.schoolofhaskell.com/user/meiersi/the-service-pattern
+
+## [DevTut](https://devtut.github.io/)
+https://devtut.github.io/haskell/foldable.html#performing-a-side-effect-for-each-element-of-a-foldable-structure
