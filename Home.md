@@ -120,3 +120,7 @@ https://stackoverflow.com/questions/63712633/what-is-zio-error-channel-and-how-t
 ## Cats Effect introduction for total newbies
 https://www.reddit.com/r/scala/comments/125gt8c/cats_effect_introduction_for_total_newbies/
 https://yadukrishnan.live/series/cats-effect
+
+
+
+https://github.com/haskell-beginners-2022/course-plan
