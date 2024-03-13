@@ -136,3 +136,6 @@ https://devtut.github.io/haskell/foldable.html#performing-a-side-effect-for-each
 
 ## 幽霊型の話
 https://scrapbox.io/LugendrePublic/%E3%82%86%E3%81%86%E3%82%8C%E3%81%84%EF%BC%8C%E3%81%84%E3%81%9E%E3%82%93%EF%BC%8C%E3%81%9D%E3%82%93%E3%81%96%E3%81%84%EF%BC%8C%EF%BE%97%EF%BD%A7%EF%BD%A9%EF%BE%9D%EF%BD%B8%EF%BE%84%EF%BD%A9%EF%BD%A9%EF%BE%8E%EF%BE%9F%EF%BE%98%EF%BE%93%EF%BD%AB%EF%BE%8C%EF%BD%A8%EF%BD%BC%EF%BE%9E%EF%BD%A9%EF%BE%91%EF%BD%AF
+
+## Free Scala FP course
+https://www.reddit.com/r/scala/comments/1bd7k85/free_scala_fp_course/
